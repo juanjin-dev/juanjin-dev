@@ -1,6 +1,6 @@
 # 陳載煥
 
-![mental-model](./mental-model.svg)
+![svg](./Ensign_of_the_Joseon_Navy.svg)
 
 ## About
 
